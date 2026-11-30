@@ -118,6 +118,7 @@ DSA-Journey/
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1254-number-of-closed-islands](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1254-number-of-closed-islands) |
 | [1352-product-of-the-last-k-numbers](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1357-apply-discount-every-n-orders) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -261,12 +262,14 @@ DSA-Journey/
 ## Hash Table
 |  |
 | ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1357-apply-discount-every-n-orders) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3934-smallest-unique-subarray](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/3934-smallest-unique-subarray) |
 ## Design
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
 |  |
 | ------- |
