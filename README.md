@@ -123,6 +123,7 @@ DSA-Journey/
 | [1357-apply-discount-every-n-orders](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1357-apply-discount-every-n-orders) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2097-valid-arrangement-of-pairs](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/2256-minimum-average-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -260,6 +261,7 @@ DSA-Journey/
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2256-minimum-average-difference](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/2256-minimum-average-difference) |
 ## Simulation
 |  |
 | ------- |
