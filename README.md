@@ -123,6 +123,7 @@ DSA-Journey/
 | [1352-product-of-the-last-k-numbers](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1357-apply-discount-every-n-orders) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1992-find-all-groups-of-farmland](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/2301-match-substring-after-replacement) |
@@ -163,6 +164,7 @@ DSA-Journey/
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -171,6 +173,7 @@ DSA-Journey/
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
 |  |
 | ------- |
@@ -179,6 +182,7 @@ DSA-Journey/
 |  |
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1992-find-all-groups-of-farmland) |
 | [3665-twisted-mirror-path-count](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Dynamic Programming
