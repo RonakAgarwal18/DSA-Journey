@@ -118,6 +118,7 @@ DSA-Journey/
 ## Array
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0169-majority-element) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -190,6 +191,7 @@ DSA-Journey/
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0053-maximum-subarray) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -199,6 +201,7 @@ DSA-Journey/
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0169-majority-element) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Tree
