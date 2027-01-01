@@ -302,6 +302,7 @@ DSA-Journey/
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1201-ugly-number-iii) |
 | [3934-smallest-unique-subarray](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/3934-smallest-unique-subarray) |
 ## Rolling Hash
@@ -368,4 +369,8 @@ DSA-Journey/
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
