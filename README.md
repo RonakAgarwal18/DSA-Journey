@@ -121,6 +121,7 @@ DSA-Journey/
 | [0053-maximum-subarray](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0229-majority-element-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1254-number-of-closed-islands](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1254-number-of-closed-islands) |
@@ -239,6 +240,7 @@ DSA-Journey/
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0229-majority-element-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -294,6 +296,7 @@ DSA-Journey/
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0229-majority-element-ii) |
 | [1357-apply-discount-every-n-orders](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1357-apply-discount-every-n-orders) |
 | [2301-match-substring-after-replacement](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/2301-match-substring-after-replacement) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -378,6 +381,7 @@ DSA-Journey/
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0229-majority-element-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Interactive
 |  |
@@ -387,4 +391,5 @@ DSA-Journey/
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
