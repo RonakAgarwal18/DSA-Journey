@@ -118,6 +118,7 @@ DSA-Journey/
 ## Array
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0169-majority-element) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1254-number-of-closed-islands](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1254-number-of-closed-islands) |
@@ -198,6 +199,7 @@ DSA-Journey/
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0169-majority-element) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Tree
 |  |
@@ -231,6 +233,7 @@ DSA-Journey/
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0169-majority-element) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -285,6 +288,7 @@ DSA-Journey/
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0169-majority-element) |
 | [1357-apply-discount-every-n-orders](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1357-apply-discount-every-n-orders) |
 | [2301-match-substring-after-replacement](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/2301-match-substring-after-replacement) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -368,9 +372,14 @@ DSA-Journey/
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0169-majority-element) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Interactive
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0278-first-bad-version) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
