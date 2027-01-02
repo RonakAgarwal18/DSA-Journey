@@ -1,13 +1,9 @@
 class Solution:
     def secondHighest(self, s: str) -> int:
-        first = second = -1
-
-        for ch in s:
-            if '0' <= ch <= '9':
-                d = int(ch)
-                if d > first:
-                    first, second = d, first
-                elif first > d > second:
-                    second = d
-
-        return second
+        found = False
+        for ch in "9876543210":
+            if ch in s:
+                if found:
+                    return int(ch)
+                found = True
+        return -1
