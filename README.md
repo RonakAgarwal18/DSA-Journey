@@ -120,6 +120,7 @@ DSA-Journey/
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0053-maximum-subarray) |
+| [0075-sort-colors](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0075-sort-colors) |
 | [0152-maximum-product-subarray](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0229-majority-element-ii) |
@@ -240,6 +241,7 @@ DSA-Journey/
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0229-majority-element-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -291,6 +293,7 @@ DSA-Journey/
 ## Two Pointers
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0075-sort-colors) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
@@ -394,4 +397,12 @@ DSA-Journey/
 | ------- |
 | [0169-majority-element](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0229-majority-element-ii) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
