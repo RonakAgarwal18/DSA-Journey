@@ -102,6 +102,7 @@ DSA-Journey/
 ## String
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1796-second-largest-digit-in-a-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/2301-match-substring-after-replacement) |
@@ -298,6 +299,7 @@ DSA-Journey/
 | [0169-majority-element](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/0229-majority-element-ii) |
 | [1357-apply-discount-every-n-orders](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1357-apply-discount-every-n-orders) |
+| [1796-second-largest-digit-in-a-string](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/1796-second-largest-digit-in-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/2301-match-substring-after-replacement) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RonakAgarwal18/DSA-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
